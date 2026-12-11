@@ -60,8 +60,9 @@ Score: 1  Solution :  Artificial Intelligencf<br>
 Score: 1  Solution :  Artificial Intelligencf<br>
 Score: 0  Solution :  Artificial Intelligence<br>
 
-<h3>program</h3>
 ```
+program
+
 import random
 import string
 
@@ -111,6 +112,8 @@ def hill_climbing(target):
 target = input("Enter the target string: ")
 hill_climbing(target)
 ```
+
+
 ```
 output
 ```
